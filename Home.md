@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: split-check-and-upload
-Commit: a55d968a2ac9cb8c61eef7b02db5936466c08f00
+Branch: use-pip-checker
+Commit: 4f2e0cb196a2cbd0bcd3d314e870f1307857ae3c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
