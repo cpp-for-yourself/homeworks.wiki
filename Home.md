@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: add-copy-task-example
-Commit: 970a6acb66d84a01e6dd3603297a17b81a363820
+Branch: niosus-patch-1
+Commit: f00794913e14d09d9e0290fa3c256a1a72df2c31
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
