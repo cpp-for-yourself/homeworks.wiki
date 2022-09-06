@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: niosus-patch-1
-Commit: f00794913e14d09d9e0290fa3c256a1a72df2c31
+Commit: 21fe870015774b54edde7cf8bd0592215005b37d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
