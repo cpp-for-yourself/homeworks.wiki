@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: niosus-patch-1
-Commit: 21fe870015774b54edde7cf8bd0592215005b37d
+Branch: add-video-link
+Commit: ede7bdf2b00900502e31a992b0cca2d517ff2819
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,15 +13,14 @@ Commit: 21fe870015774b54edde7cf8bd0592215005b37d
 
 <details><summary><b>Example homework | Copy of the example (fill me) | Ls output test</b></summary>
 
+
+**`Status code`** 13
+
 **`stderr`**
-```apiblueprint
+```css
 No value. Cannot convert  to 'string'.
 ```
 
-**`stdout`**
-```
-
-```
 
 --------
 
