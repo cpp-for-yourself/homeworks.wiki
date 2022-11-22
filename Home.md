@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: reusable-job
-Commit: 664509992f0e886001d0368b64f5dd98552c852e
+Commit: 36a035714738a0856a87e6df657f736a89545d1e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
