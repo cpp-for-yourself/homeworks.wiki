@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: add-video-link
-Commit: ede7bdf2b00900502e31a992b0cca2d517ff2819
+Branch: reusable-job
+Commit: 432aca956525324053d7b991a9308affe712e841
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
