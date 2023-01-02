@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: use-checker-version
-Commit: 2a148e119241d9d30033a923eabd1e80ff7f54ef
+Commit: 7bd90cfb8c2aa503886b4606ef08cdd65efe0454
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
