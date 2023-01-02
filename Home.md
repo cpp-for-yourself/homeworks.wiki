@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: use-checker-version
-Commit: 7bd90cfb8c2aa503886b4606ef08cdd65efe0454
+Branch: use-new-checker
+Commit: f4072b98ea45e1fbac752a0ea5e4ef0f744d0ebd
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,9 +16,22 @@ Commit: 7bd90cfb8c2aa503886b4606ef08cdd65efe0454
 
 **`Status code`** 13
 
-**`stderr`**
-```css
-No value. Cannot convert  to 'string'.
+**`Input`**
+```
+bash commands.sh
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1 +1 @@
+
+-
++commands.sh
+
 ```
 
 
