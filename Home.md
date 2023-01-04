@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: use-new-checker
-Commit: f4072b98ea45e1fbac752a0ea5e4ef0f744d0ebd
+Commit: d96ab92953cf245a369ebd1d15e1e2f3777b17d5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
