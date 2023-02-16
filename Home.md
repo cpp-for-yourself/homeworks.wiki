@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: write-all
-Commit: 86d8a36976c5cecc0cf0bd682fedd0fd3393fe01
+Commit: b1a0eebaeb9713e891fe2ef2c4a3542d2160e198
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
