@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: simplify
-Commit: 4df7c300bd11bbd19eb109d283fecc2adebabcd6
+Branch: write-all
+Commit: 7f9960d02617092f36c1cde213e5b4c4611b7b74
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
