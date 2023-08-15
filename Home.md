@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: write-all
-Commit: b1a0eebaeb9713e891fe2ef2c4a3542d2160e198
+Branch: add-gitignore
+Commit: b0b3914fe4dbd8a5d534ddf9d6e9057ccac04e12
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
